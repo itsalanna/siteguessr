@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "rounds": [
+    {
+      "answer": "Reuters",
+      "year": 2000,
+      "accept": [
+        "reuters"
+      ],
+      "fact": "Reuters built its reputation over more than a century as a wire service supplying news to other outlets, and its website was one of the first to make that raw wire content available directly to the public.",
+      "beforeImg": "images/2026-11-30/reuters-then.png",
+      "afterImg": "images/2026-11-30/reuters-now.png"
+    },
+    {
+      "answer": "Napster",
+      "year": 2000,
+      "accept": [
+        "napster"
+      ],
+      "fact": "Napster's original file-sharing service was sued into shutting down in 2001, but the brand survived and was later relaunched as a legal paid streaming service.",
+      "beforeImg": "images/2026-11-30/napster-then.png",
+      "afterImg": "images/2026-11-30/napster-now.png"
+    },
+    {
+      "answer": "Blockbuster",
+      "year": 2004,
+      "accept": [
+        "blockbuster"
+      ],
+      "fact": "Blockbuster launched an online DVD-by-mail service in 2004 specifically to compete with Netflix, only a few years before streaming made the entire rental model obsolete.",
+      "beforeImg": "images/2026-11-30/blockbuster-then.png",
+      "afterImg": "images/2026-11-30/blockbuster-now.png"
+    },
+    {
+      "answer": "Nintendo",
+      "year": 2001,
+      "accept": [
+        "nintendo"
+      ],
+      "fact": "Nintendo's site in the early 2000s was promoting both the GameCube and Game Boy Advance simultaneously, an unusually broad two-console push even by Nintendo's standards.",
+      "beforeImg": "images/2026-11-30/nintendo-then.png",
+      "afterImg": "images/2026-11-30/nintendo-now.png"
+    },
+    {
+      "answer": "ZDNet",
+      "year": 2000,
+      "accept": [
+        "zdnet"
+      ],
+      "fact": "ZDNet grew out of Ziff Davis's print computer magazines, translating decades of tech-publishing credibility into one of the earliest major tech news websites.",
+      "beforeImg": "images/2026-11-30/zdnet-then.png",
+      "afterImg": "images/2026-11-30/zdnet-now.png"
+    }
+  ]
+}
