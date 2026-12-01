@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "rounds": [
+    {
+      "answer": "Ancestry.com",
+      "year": 2002,
+      "accept": [
+        "ancestry.com",
+        "ancestry"
+      ],
+      "fact": "Ancestry.com digitized enormous volumes of census and historical records, turning genealogy from a hobby that required physical archive visits into something searchable from home.",
+      "beforeImg": "images/2026-12-01/ancestry-then.png",
+      "afterImg": "images/2026-12-01/ancestry-now.png"
+    },
+    {
+      "answer": "BBC",
+      "year": 2000,
+      "accept": [
+        "bbc"
+      ],
+      "fact": "BBC Online launched in 1997 and was one of the first major broadcasters to build a genuinely large-scale news website, well ahead of most American networks doing the same.",
+      "beforeImg": "images/2026-12-01/bbc-then.png",
+      "afterImg": "images/2026-12-01/bbc-now.png"
+    },
+    {
+      "answer": "TypePad",
+      "year": 2005,
+      "accept": [
+        "typepad"
+      ],
+      "fact": "TypePad positioned itself as a more polished, professional blogging platform than free competitors, aimed at users willing to pay for more design control.",
+      "beforeImg": "images/2026-12-01/typepad-then.png",
+      "afterImg": "images/2026-12-01/typepad-now.png"
+    },
+    {
+      "answer": "Netscape",
+      "year": 1999,
+      "accept": [
+        "netscape"
+      ],
+      "fact": "Netscape's browser dominated the early web so completely that Microsoft bundling Internet Explorer with Windows to compete became the center of a landmark antitrust case.",
+      "beforeImg": "images/2026-12-01/netscape-then.png",
+      "afterImg": "images/2026-12-01/netscape-now.png"
+    },
+    {
+      "answer": "Winamp",
+      "year": 2000,
+      "accept": [
+        "winamp"
+      ],
+      "fact": "Winamp's slogan 'It really whips the llama's ass' became one of the most recognizable taglines of the early MP3 era, and its skinnable interface inspired an entire community of custom designs.",
+      "beforeImg": "images/2026-12-01/winamp-then.png",
+      "afterImg": "images/2026-12-01/winamp-now.png"
+    }
+  ]
+}
