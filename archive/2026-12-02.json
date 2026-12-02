@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "rounds": [
+    {
+      "answer": "BuzzFeed",
+      "year": 2009,
+      "accept": [
+        "buzzfeed"
+      ],
+      "fact": "BuzzFeed started in 2006 as an experiment in tracking what content spreads virally online, well before its listicle format became one of the most imitated web formats of the 2010s.",
+      "beforeImg": "images/2026-12-02/buzzfeed-then.png",
+      "afterImg": "images/2026-12-02/buzzfeed-now.png"
+    },
+    {
+      "answer": "The New York Times",
+      "year": 2000,
+      "accept": [
+        "new york times",
+        "nytimes",
+        "nyt"
+      ],
+      "fact": "The New York Times went online in 1996 and required free registration from the start, a controversial-at-the-time model that foreshadowed the paywalls most news sites use today.",
+      "beforeImg": "images/2026-12-02/nytimes-then.png",
+      "afterImg": "images/2026-12-02/nytimes-now.png"
+    },
+    {
+      "answer": "LimeWire",
+      "year": 2005,
+      "accept": [
+        "limewire"
+      ],
+      "fact": "LimeWire became one of the most popular peer-to-peer file-sharing programs after Napster's shutdown, before being forced offline itself by a 2010 court injunction.",
+      "beforeImg": "images/2026-12-02/limewire-then.png",
+      "afterImg": "images/2026-12-02/limewire-now.png"
+    },
+    {
+      "answer": "GeoCities",
+      "year": 1999,
+      "accept": [
+        "geocities"
+      ],
+      "fact": "GeoCities organized user pages into themed 'neighborhoods' like Hollywood and SiliconValley, and at its peak was one of the most-visited sites on the entire web before Yahoo shut it down in 2009.",
+      "beforeImg": "images/2026-12-02/geocities-then.png",
+      "afterImg": "images/2026-12-02/geocities-now.png"
+    },
+    {
+      "answer": "Dogpile",
+      "year": 2000,
+      "accept": [
+        "dogpile"
+      ],
+      "fact": "Dogpile was a 'metasearch' engine that combined results from multiple search engines at once, a workaround from an era when no single search engine indexed the whole web well.",
+      "beforeImg": "images/2026-12-02/dogpile-then.png",
+      "afterImg": "images/2026-12-02/dogpile-now.png"
+    }
+  ]
+}
