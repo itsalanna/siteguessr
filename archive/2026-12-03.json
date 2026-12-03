@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-03",
+  "rounds": [
+    {
+      "answer": "ABC News",
+      "year": 2000,
+      "accept": [
+        "abc news"
+      ],
+      "fact": "ABC News's early website tried to translate its broadcast anchors' star power onto the web, with a design that prioritized video clips even when most users were still on dial-up.",
+      "beforeImg": "images/2026-12-03/abcnews-then.png",
+      "afterImg": "images/2026-12-03/abcnews-now.png"
+    },
+    {
+      "answer": "PayPal",
+      "year": 2000,
+      "accept": [
+        "paypal"
+      ],
+      "fact": "PayPal originally grew by paying users real money just to sign up and refer friends, an aggressive growth tactic that helped it become the dominant way to pay on eBay.",
+      "beforeImg": "images/2026-12-03/paypal-then.png",
+      "afterImg": "images/2026-12-03/paypal-now.png"
+    },
+    {
+      "answer": "Blizzard Entertainment",
+      "year": 2000,
+      "accept": [
+        "blizzard",
+        "blizzard entertainment"
+      ],
+      "fact": "Blizzard's late-90s site supported both Diablo and StarCraft, two games that helped define entire genres and whose online play features were unusually ambitious for their time.",
+      "beforeImg": "images/2026-12-03/blizzard-then.png",
+      "afterImg": "images/2026-12-03/blizzard-now.png"
+    },
+    {
+      "answer": "Opera",
+      "year": 2003,
+      "accept": [
+        "opera browser",
+        "opera"
+      ],
+      "fact": "Opera was one of the first browsers to introduce tabbed browsing and built-in mouse gestures, features that later became standard across every major browser.",
+      "beforeImg": "images/2026-12-03/opera-then.png",
+      "afterImg": "images/2026-12-03/opera-now.png"
+    },
+    {
+      "answer": "Charles Schwab",
+      "year": 2000,
+      "accept": [
+        "charles schwab",
+        "schwab"
+      ],
+      "fact": "Charles Schwab was one of the first traditional brokerages to fully embrace online trading, helping legitimize the idea for investors who didn't trust newer online-only upstarts.",
+      "beforeImg": "images/2026-12-03/schwab-then.png",
+      "afterImg": "images/2026-12-03/schwab-now.png"
+    }
+  ]
+}
