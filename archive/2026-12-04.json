@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "rounds": [
+    {
+      "answer": "Zappos",
+      "year": 2005,
+      "accept": [
+        "zappos"
+      ],
+      "fact": "Zappos grew by selling shoes online at a time when most people assumed nobody would buy shoes without trying them on, backed by a famously generous free-returns policy.",
+      "beforeImg": "images/2026-12-04/zappos-then.png",
+      "afterImg": "images/2026-12-04/zappos-now.png"
+    },
+    {
+      "answer": "Newegg",
+      "year": 2005,
+      "accept": [
+        "newegg"
+      ],
+      "fact": "Newegg built a loyal following among PC builders by focusing almost entirely on computer parts, with a reputation for detailed listings and fast shipping that rivaled Amazon in that niche.",
+      "beforeImg": "images/2026-12-04/newegg-then.png",
+      "afterImg": "images/2026-12-04/newegg-now.png"
+    },
+    {
+      "answer": "Wired",
+      "year": 2000,
+      "accept": [
+        "wired"
+      ],
+      "fact": "Wired magazine's website carried over its distinctive, colorful print design into the browser, standing out at a time when most news sites still looked like plain digital newspapers.",
+      "beforeImg": "images/2026-12-04/wired-then.png",
+      "afterImg": "images/2026-12-04/wired-now.png"
+    },
+    {
+      "answer": "Metacafe",
+      "year": 2007,
+      "accept": [
+        "metacafe"
+      ],
+      "fact": "Metacafe was a serious early rival to YouTube, at one point drawing tens of millions of monthly viewers by paying creators for popular videos.",
+      "beforeImg": "images/2026-12-04/metacafe-then.png",
+      "afterImg": "images/2026-12-04/metacafe-now.png"
+    },
+    {
+      "answer": "Foursquare",
+      "year": 2011,
+      "accept": [
+        "foursquare",
+        "4square"
+      ],
+      "fact": "Foursquare's whole early identity was built around competitive check-ins and 'mayorships' of physical locations, a gamified feature that mostly disappeared as the app pivoted toward recommendations.",
+      "beforeImg": "images/2026-12-04/foursquare-then.png",
+      "afterImg": "images/2026-12-04/foursquare-now.png"
+    }
+  ]
+}
