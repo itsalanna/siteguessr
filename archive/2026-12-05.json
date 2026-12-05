@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-05",
+  "rounds": [
+    {
+      "answer": "LAUNCH",
+      "year": 2000,
+      "accept": [
+        "launch",
+        "launch.com"
+      ],
+      "fact": "LAUNCH (later LAUNCHcast) was one of Yahoo's earliest music properties, offering personalized internet radio years before Pandora or Spotify existed.",
+      "beforeImg": "images/2026-12-05/launch-then.png",
+      "afterImg": "images/2026-12-05/launch-now.png"
+    },
+    {
+      "answer": "Netscape",
+      "year": 1999,
+      "accept": [
+        "netscape"
+      ],
+      "fact": "Netscape's browser dominated the early web so completely that Microsoft bundling Internet Explorer with Windows to compete became the center of a landmark antitrust case.",
+      "beforeImg": "images/2026-12-05/netscape-then.png",
+      "afterImg": "images/2026-12-05/netscape-now.png"
+    },
+    {
+      "answer": "CitySearch",
+      "year": 2000,
+      "accept": [
+        "citysearch"
+      ],
+      "fact": "CitySearch was one of the first sites to organize local business listings and reviews by city, years before Yelp or Google Maps made that kind of local search completely routine.",
+      "beforeImg": "images/2026-12-05/citysearch-then.png",
+      "afterImg": "images/2026-12-05/citysearch-now.png"
+    },
+    {
+      "answer": "Miniclip",
+      "year": 2006,
+      "accept": [
+        "miniclip"
+      ],
+      "fact": "Miniclip built its whole library around free browser-based Flash games, becoming one of the biggest casual gaming destinations before Flash was phased out industry-wide.",
+      "beforeImg": "images/2026-12-05/miniclip-then.png",
+      "afterImg": "images/2026-12-05/miniclip-now.png"
+    },
+    {
+      "answer": "Realtor.com",
+      "year": 2000,
+      "accept": [
+        "realtor.com",
+        "realtor"
+      ],
+      "fact": "Realtor.com launched in 1996 as the official listing site backed by the National Association of Realtors, giving it access to a huge database of listings its early competitors lacked.",
+      "beforeImg": "images/2026-12-05/realtor-then.png",
+      "afterImg": "images/2026-12-05/realtor-now.png"
+    }
+  ]
+}
