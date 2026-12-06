@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-06",
+  "rounds": [
+    {
+      "answer": "CollegeHumor",
+      "year": 2006,
+      "accept": [
+        "collegehumor",
+        "college humor"
+      ],
+      "fact": "CollegeHumor grew from a college student's side project into a full comedy video studio, launching the careers of several writers and performers who later worked in mainstream TV and film.",
+      "beforeImg": "images/2026-12-06/collegehumor-then.png",
+      "afterImg": "images/2026-12-06/collegehumor-now.png"
+    },
+    {
+      "answer": "Zillow",
+      "year": 2007,
+      "accept": [
+        "zillow"
+      ],
+      "fact": "Zillow launched in 2006 and was one of the first sites to give the public free access to home value estimates, a feature ('Zestimate') that unsettled a lot of real estate agents at the time.",
+      "beforeImg": "images/2026-12-06/zillow-then.png",
+      "afterImg": "images/2026-12-06/zillow-now.png"
+    },
+    {
+      "answer": "Salon",
+      "year": 2000,
+      "accept": [
+        "salon",
+        "salon.com"
+      ],
+      "fact": "Salon launched in 1995 as one of the first online-only magazines with no print edition at all, betting entirely on the web as a legitimate home for serious journalism.",
+      "beforeImg": "images/2026-12-06/salon-then.png",
+      "afterImg": "images/2026-12-06/salon-now.png"
+    },
+    {
+      "answer": "PayPal",
+      "year": 2000,
+      "accept": [
+        "paypal"
+      ],
+      "fact": "PayPal originally grew by paying users real money just to sign up and refer friends, an aggressive growth tactic that helped it become the dominant way to pay on eBay.",
+      "beforeImg": "images/2026-12-06/paypal-then.png",
+      "afterImg": "images/2026-12-06/paypal-now.png"
+    },
+    {
+      "answer": "Tumblr",
+      "year": 2010,
+      "accept": [
+        "tumblr"
+      ],
+      "fact": "Tumblr popularized the short-form 'microblogging' format, and grew so fast in its early years that it regularly had to fight off downtime from its own success.",
+      "beforeImg": "images/2026-12-06/tumblr-then.png",
+      "afterImg": "images/2026-12-06/tumblr-now.png"
+    }
+  ]
+}
