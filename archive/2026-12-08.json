@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "rounds": [
+    {
+      "answer": "NFL",
+      "year": 2000,
+      "accept": [
+        "nfl"
+      ],
+      "fact": "NFL.com's early design centered heavily on the fantasy football tools that were just starting to become a mainstream hobby, well before fantasy sports turned into a billion-dollar industry.",
+      "beforeImg": "images/2026-12-08/nfl-then.png",
+      "afterImg": "images/2026-12-08/nfl-now.png"
+    },
+    {
+      "answer": "IMDb",
+      "year": 2000,
+      "accept": [
+        "imdb"
+      ],
+      "fact": "IMDb started in 1990 as a hobbyist mailing list of movie trivia before becoming a website, and is still one of the oldest continuously running sites on the entire internet.",
+      "beforeImg": "images/2026-12-08/imdb-then.png",
+      "afterImg": "images/2026-12-08/imdb-now.png"
+    },
+    {
+      "answer": "LimeWire",
+      "year": 2005,
+      "accept": [
+        "limewire"
+      ],
+      "fact": "LimeWire became one of the most popular peer-to-peer file-sharing programs after Napster's shutdown, before being forced offline itself by a 2010 court injunction.",
+      "beforeImg": "images/2026-12-08/limewire-then.png",
+      "afterImg": "images/2026-12-08/limewire-now.png"
+    },
+    {
+      "answer": "WebCrawler",
+      "year": 1998,
+      "accept": [
+        "webcrawler",
+        "web crawler"
+      ],
+      "fact": "WebCrawler, launched in 1994, was the first search engine to provide full-text search of the web, a basic feature that wasn't yet standard among its competitors.",
+      "beforeImg": "images/2026-12-08/webcrawler-then.png",
+      "afterImg": "images/2026-12-08/webcrawler-now.png"
+    },
+    {
+      "answer": "Xbox",
+      "year": 2002,
+      "accept": [
+        "xbox"
+      ],
+      "fact": "Xbox.com launched alongside Microsoft's first console in 2001, marking the company's first serious entry into a gaming hardware market long dominated by Sony and Nintendo.",
+      "beforeImg": "images/2026-12-08/xbox-then.png",
+      "afterImg": "images/2026-12-08/xbox-now.png"
+    }
+  ]
+}
