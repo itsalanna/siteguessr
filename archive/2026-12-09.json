@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "rounds": [
+    {
+      "answer": "Encyclopedia Britannica",
+      "year": 2000,
+      "accept": [
+        "britannica",
+        "encyclopedia britannica"
+      ],
+      "fact": "Encyclopedia Britannica put its entire encyclopedia online for free in 1999, a bold bet that ad revenue could replace its centuries-old subscription business, before pulling back a year later.",
+      "beforeImg": "images/2026-12-09/britannica-then.png",
+      "afterImg": "images/2026-12-09/britannica-now.png"
+    },
+    {
+      "answer": "Addicting Games",
+      "year": 2005,
+      "accept": [
+        "addicting games",
+        "addictinggames"
+      ],
+      "fact": "Addicting Games grew rapidly during the mid-2000s Flash gaming boom, hosting thousands of free browser games at a time when installing a game usually still meant buying a physical disc.",
+      "beforeImg": "images/2026-12-09/addictinggames-then.png",
+      "afterImg": "images/2026-12-09/addictinggames-now.png"
+    },
+    {
+      "answer": "HotBot",
+      "year": 1999,
+      "accept": [
+        "hotbot"
+      ],
+      "fact": "HotBot launched in 1996 with a distinctly loud, colorful interface, and was one of the first search engines to index the full text of pages rather than just titles and keywords.",
+      "beforeImg": "images/2026-12-09/hotbot-then.png",
+      "afterImg": "images/2026-12-09/hotbot-now.png"
+    },
+    {
+      "answer": "Ask Jeeves",
+      "year": 2000,
+      "accept": [
+        "ask jeeves",
+        "ask.com",
+        "ask"
+      ],
+      "fact": "Ask Jeeves branded itself around a friendly butler mascot and the pitch of asking questions in plain English, a contrast to the keyword-heavy search engines of the era.",
+      "beforeImg": "images/2026-12-09/ask-then.png",
+      "afterImg": "images/2026-12-09/ask-now.png"
+    },
+    {
+      "answer": "YouTube",
+      "year": 2008,
+      "accept": [
+        "youtube",
+        "you tube",
+        "yt"
+      ],
+      "fact": "Star ratings lasted until 2010. They were retired because almost everyone rated either 5 stars or 1, so the site switched to thumbs up/down.",
+      "beforeImg": "images/2026-12-09/youtube-then.png",
+      "afterImg": "images/2026-12-09/youtube-now.png"
+    }
+  ]
+}
