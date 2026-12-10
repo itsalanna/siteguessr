@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "rounds": [
+    {
+      "answer": "Blogger",
+      "year": 2003,
+      "accept": [
+        "blogger"
+      ],
+      "fact": "Blogger launched in 1999 and is one of the tools credited with popularizing the word 'blog' itself, before Google acquired it in 2003.",
+      "beforeImg": "images/2026-12-10/blogger-then.png",
+      "afterImg": "images/2026-12-10/blogger-now.png"
+    },
+    {
+      "answer": "Napster",
+      "year": 2000,
+      "accept": [
+        "napster"
+      ],
+      "fact": "Napster's original file-sharing service was sued into shutting down in 2001, but the brand survived and was later relaunched as a legal paid streaming service.",
+      "beforeImg": "images/2026-12-10/napster-then.png",
+      "afterImg": "images/2026-12-10/napster-now.png"
+    },
+    {
+      "answer": "Juno",
+      "year": 1999,
+      "accept": [
+        "juno"
+      ],
+      "fact": "Juno offered free dial-up internet paid for entirely by advertising, and later merged with rival NetZero to survive the end of the free-ISP era.",
+      "beforeImg": "images/2026-12-10/juno-then.png",
+      "afterImg": "images/2026-12-10/juno-now.png"
+    },
+    {
+      "answer": "Zillow",
+      "year": 2007,
+      "accept": [
+        "zillow"
+      ],
+      "fact": "Zillow launched in 2006 and was one of the first sites to give the public free access to home value estimates, a feature ('Zestimate') that unsettled a lot of real estate agents at the time.",
+      "beforeImg": "images/2026-12-10/zillow-then.png",
+      "afterImg": "images/2026-12-10/zillow-now.png"
+    },
+    {
+      "answer": "TypePad",
+      "year": 2005,
+      "accept": [
+        "typepad"
+      ],
+      "fact": "TypePad positioned itself as a more polished, professional blogging platform than free competitors, aimed at users willing to pay for more design control.",
+      "beforeImg": "images/2026-12-10/typepad-then.png",
+      "afterImg": "images/2026-12-10/typepad-now.png"
+    }
+  ]
+}
