@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-11",
+  "rounds": [
+    {
+      "answer": "Ask Jeeves",
+      "year": 2000,
+      "accept": [
+        "ask jeeves",
+        "ask.com",
+        "ask"
+      ],
+      "fact": "Ask Jeeves branded itself around a friendly butler mascot and the pitch of asking questions in plain English, a contrast to the keyword-heavy search engines of the era.",
+      "beforeImg": "images/2026-12-11/ask-then.png",
+      "afterImg": "images/2026-12-11/ask-now.png"
+    },
+    {
+      "answer": "Gawker",
+      "year": 2007,
+      "accept": [
+        "gawker"
+      ],
+      "fact": "Gawker built its identity on gossipy, irreverent media and tech coverage, and its comment sections were an early influential experiment in giving readers real visibility on a media site.",
+      "beforeImg": "images/2026-12-11/gawker-then.png",
+      "afterImg": "images/2026-12-11/gawker-now.png"
+    },
+    {
+      "answer": "iTunes",
+      "year": 2004,
+      "accept": [
+        "itunes"
+      ],
+      "fact": "The iTunes Store launched in 2003 selling songs for 99 cents each, a pricing model credited with convincing the music industry that people would actually pay for legal downloads.",
+      "beforeImg": "images/2026-12-11/itunes-then.png",
+      "afterImg": "images/2026-12-11/itunes-now.png"
+    },
+    {
+      "answer": "NBA",
+      "year": 2000,
+      "accept": [
+        "nba"
+      ],
+      "fact": "NBA.com launched in 1995 and was notable for how quickly it embraced streaming highlight clips, even though most fans at the time were still on connections far too slow to watch them smoothly.",
+      "beforeImg": "images/2026-12-11/nba-then.png",
+      "afterImg": "images/2026-12-11/nba-now.png"
+    },
+    {
+      "answer": "Newegg",
+      "year": 2005,
+      "accept": [
+        "newegg"
+      ],
+      "fact": "Newegg built a loyal following among PC builders by focusing almost entirely on computer parts, with a reputation for detailed listings and fast shipping that rivaled Amazon in that niche.",
+      "beforeImg": "images/2026-12-11/newegg-then.png",
+      "afterImg": "images/2026-12-11/newegg-now.png"
+    }
+  ]
+}
