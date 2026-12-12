@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-12",
+  "rounds": [
+    {
+      "answer": "Lycos",
+      "year": 1999,
+      "accept": [
+        "lycos"
+      ],
+      "fact": "Lycos was briefly the most-visited website on the internet in 1999, its search engine and portal combo making it a serious early rival to Yahoo.",
+      "beforeImg": "images/2026-12-12/lycos-then.png",
+      "afterImg": "images/2026-12-12/lycos-now.png"
+    },
+    {
+      "answer": "CNN",
+      "year": 2000,
+      "accept": [
+        "cnn",
+        "cable news network"
+      ],
+      "fact": "CNN.com's early design crammed dozens of headlines onto one dense page, a layout style that dominated news sites for years before cleaner, story-focused redesigns took over.",
+      "beforeImg": "images/2026-12-12/cnn-then.png",
+      "afterImg": "images/2026-12-12/cnn-now.png"
+    },
+    {
+      "answer": "CollegeHumor",
+      "year": 2006,
+      "accept": [
+        "collegehumor",
+        "college humor"
+      ],
+      "fact": "CollegeHumor grew from a college student's side project into a full comedy video studio, launching the careers of several writers and performers who later worked in mainstream TV and film.",
+      "beforeImg": "images/2026-12-12/collegehumor-then.png",
+      "afterImg": "images/2026-12-12/collegehumor-now.png"
+    },
+    {
+      "answer": "Woot",
+      "year": 2006,
+      "accept": [
+        "woot"
+      ],
+      "fact": "Woot's entire business model was selling exactly one product per day until it sold out, a simple gimmick that built a cult following before Amazon eventually bought the company.",
+      "beforeImg": "images/2026-12-12/woot-then.png",
+      "afterImg": "images/2026-12-12/woot-now.png"
+    },
+    {
+      "answer": "Yelp",
+      "year": 2008,
+      "accept": [
+        "yelp"
+      ],
+      "fact": "Yelp started in 2004 as an email-based referral service before pivoting to the review-website format it's known for today, after users kept asking for a public place to post reviews.",
+      "beforeImg": "images/2026-12-12/yelp-then.png",
+      "afterImg": "images/2026-12-12/yelp-now.png"
+    }
+  ]
+}
