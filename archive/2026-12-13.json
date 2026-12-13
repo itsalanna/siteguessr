@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-13",
+  "rounds": [
+    {
+      "answer": "Tucows",
+      "year": 1999,
+      "accept": [
+        "tucows"
+      ],
+      "fact": "Tucows started in 1993 as a curated shareware download library (the name stood for 'The Ultimate Collection of Winsock Software') before evolving into an internet services company.",
+      "beforeImg": "images/2026-12-13/tucows-then.png",
+      "afterImg": "images/2026-12-13/tucows-now.png"
+    },
+    {
+      "answer": "HotBot",
+      "year": 1999,
+      "accept": [
+        "hotbot"
+      ],
+      "fact": "HotBot launched in 1996 with a distinctly loud, colorful interface, and was one of the first search engines to index the full text of pages rather than just titles and keywords.",
+      "beforeImg": "images/2026-12-13/hotbot-then.png",
+      "afterImg": "images/2026-12-13/hotbot-now.png"
+    },
+    {
+      "answer": "Shutterfly",
+      "year": 2005,
+      "accept": [
+        "shutterfly"
+      ],
+      "fact": "Shutterfly built its business on printing physical photo books from digital pictures, a bridge business between film photography and today's all-digital photo storage.",
+      "beforeImg": "images/2026-12-13/shutterfly-then.png",
+      "afterImg": "images/2026-12-13/shutterfly-now.png"
+    },
+    {
+      "answer": "IMDb",
+      "year": 2000,
+      "accept": [
+        "imdb"
+      ],
+      "fact": "IMDb started in 1990 as a hobbyist mailing list of movie trivia before becoming a website, and is still one of the oldest continuously running sites on the entire internet.",
+      "beforeImg": "images/2026-12-13/imdb-then.png",
+      "afterImg": "images/2026-12-13/imdb-now.png"
+    },
+    {
+      "answer": "Reuters",
+      "year": 2000,
+      "accept": [
+        "reuters"
+      ],
+      "fact": "Reuters built its reputation over more than a century as a wire service supplying news to other outlets, and its website was one of the first to make that raw wire content available directly to the public.",
+      "beforeImg": "images/2026-12-13/reuters-then.png",
+      "afterImg": "images/2026-12-13/reuters-now.png"
+    }
+  ]
+}
