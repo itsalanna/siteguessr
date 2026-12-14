@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-14",
+  "rounds": [
+    {
+      "answer": "Fox News",
+      "year": 2001,
+      "accept": [
+        "fox news"
+      ],
+      "fact": "Fox News launched its website alongside the cable channel in the mid-90s, and its early design leaned heavily on the bold red-white-and-blue branding that still defines the network today.",
+      "beforeImg": "images/2026-12-14/foxnews-then.png",
+      "afterImg": "images/2026-12-14/foxnews-now.png"
+    },
+    {
+      "answer": "Kickstarter",
+      "year": 2010,
+      "accept": [
+        "kickstarter"
+      ],
+      "fact": "Kickstarter launched in 2009 and popularized the all-or-nothing crowdfunding model, where projects only get funded if they hit their goal, a rule meant to protect backers.",
+      "beforeImg": "images/2026-12-14/kickstarter-then.png",
+      "afterImg": "images/2026-12-14/kickstarter-now.png"
+    },
+    {
+      "answer": "Digg",
+      "year": 2006,
+      "accept": [
+        "digg"
+      ],
+      "fact": "Digg pioneered the user-voted news-aggregation format years before Reddit took over that space, and a single controversial 2010 redesign is often cited as the reason it lost most of its audience.",
+      "beforeImg": "images/2026-12-14/digg-then.png",
+      "afterImg": "images/2026-12-14/digg-now.png"
+    },
+    {
+      "answer": "RealPlayer",
+      "year": 1999,
+      "accept": [
+        "realplayer",
+        "real player"
+      ],
+      "fact": "RealPlayer's streaming format was, for years, the primary way people watched video and listened to audio online, long before YouTube or Spotify existed.",
+      "beforeImg": "images/2026-12-14/realplayer-then.png",
+      "afterImg": "images/2026-12-14/realplayer-now.png"
+    },
+    {
+      "answer": "Apple",
+      "year": 1999,
+      "accept": [
+        "apple",
+        "applecom"
+      ],
+      "fact": "This was the candy-colored iMac era. Apple's site leaned hard into translucent plastic and drop shadows, years before the brushed-aluminum minimalism it's known for today.",
+      "beforeImg": "images/2026-12-14/apple-then.png",
+      "afterImg": "images/2026-12-14/apple-now.png"
+    }
+  ]
+}
