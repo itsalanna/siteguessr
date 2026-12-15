@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-15",
+  "rounds": [
+    {
+      "answer": "Break.com",
+      "year": 2007,
+      "accept": [
+        "break.com",
+        "break"
+      ],
+      "fact": "Break.com built its early audience around viral videos aimed specifically at young men, a more niche focus than general-purpose video sites like YouTube.",
+      "beforeImg": "images/2026-12-15/break-then.png",
+      "afterImg": "images/2026-12-15/break-now.png"
+    },
+    {
+      "answer": "GeoCities",
+      "year": 1999,
+      "accept": [
+        "geocities"
+      ],
+      "fact": "GeoCities organized user pages into themed 'neighborhoods' like Hollywood and SiliconValley, and at its peak was one of the most-visited sites on the entire web before Yahoo shut it down in 2009.",
+      "beforeImg": "images/2026-12-15/geocities-then.png",
+      "afterImg": "images/2026-12-15/geocities-now.png"
+    },
+    {
+      "answer": "TechCrunch",
+      "year": 2008,
+      "accept": [
+        "techcrunch"
+      ],
+      "fact": "TechCrunch launched in 2005 covering Silicon Valley startups specifically, and became so influential that a positive TechCrunch writeup could meaningfully affect a young company's funding prospects.",
+      "beforeImg": "images/2026-12-15/techcrunch-then.png",
+      "afterImg": "images/2026-12-15/techcrunch-now.png"
+    },
+    {
+      "answer": "Ask Jeeves",
+      "year": 2000,
+      "accept": [
+        "ask jeeves",
+        "ask.com",
+        "ask"
+      ],
+      "fact": "Ask Jeeves branded itself around a friendly butler mascot and the pitch of asking questions in plain English, a contrast to the keyword-heavy search engines of the era.",
+      "beforeImg": "images/2026-12-15/ask-then.png",
+      "afterImg": "images/2026-12-15/ask-now.png"
+    },
+    {
+      "answer": "Blizzard Entertainment",
+      "year": 2000,
+      "accept": [
+        "blizzard",
+        "blizzard entertainment"
+      ],
+      "fact": "Blizzard's late-90s site supported both Diablo and StarCraft, two games that helped define entire genres and whose online play features were unusually ambitious for their time.",
+      "beforeImg": "images/2026-12-15/blizzard-then.png",
+      "afterImg": "images/2026-12-15/blizzard-now.png"
+    }
+  ]
+}
