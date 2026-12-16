@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-16",
+  "rounds": [
+    {
+      "answer": "Newegg",
+      "year": 2005,
+      "accept": [
+        "newegg"
+      ],
+      "fact": "Newegg built a loyal following among PC builders by focusing almost entirely on computer parts, with a reputation for detailed listings and fast shipping that rivaled Amazon in that niche.",
+      "beforeImg": "images/2026-12-16/newegg-then.png",
+      "afterImg": "images/2026-12-16/newegg-now.png"
+    },
+    {
+      "answer": "Friendster",
+      "year": 2004,
+      "accept": [
+        "friendster"
+      ],
+      "fact": "Friendster launched in 2002 and is widely credited as one of the first mainstream social networks, predating both MySpace and Facebook, before its own popularity overwhelmed its servers.",
+      "beforeImg": "images/2026-12-16/friendster-then.png",
+      "afterImg": "images/2026-12-16/friendster-now.png"
+    },
+    {
+      "answer": "Webshots",
+      "year": 2004,
+      "accept": [
+        "webshots"
+      ],
+      "fact": "Webshots was one of the most popular photo-sharing communities of the early 2000s, and was also widely used as a source for desktop wallpaper downloads.",
+      "beforeImg": "images/2026-12-16/webshots-then.png",
+      "afterImg": "images/2026-12-16/webshots-now.png"
+    },
+    {
+      "answer": "RadioShack",
+      "year": 2003,
+      "accept": [
+        "radioshack",
+        "radio shack"
+      ],
+      "fact": "RadioShack's website in the early 2000s tried to combine its parts-and-electronics heritage with early attempts at cell phone retail, a business mix that never quite gelled online.",
+      "beforeImg": "images/2026-12-16/radioshack-then.png",
+      "afterImg": "images/2026-12-16/radioshack-now.png"
+    },
+    {
+      "answer": "Neopets",
+      "year": 2003,
+      "accept": [
+        "neopets"
+      ],
+      "fact": "Neopets combined virtual pet care with a whole in-game economy, and its blending of ads directly into games and content drew scrutiny as advertising to kids became a bigger issue.",
+      "beforeImg": "images/2026-12-16/neopets-then.png",
+      "afterImg": "images/2026-12-16/neopets-now.png"
+    }
+  ]
+}
