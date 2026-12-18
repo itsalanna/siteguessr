@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "rounds": [
+    {
+      "answer": "Yahoo!",
+      "year": 1998,
+      "accept": [
+        "yahoo",
+        "yahoocom"
+      ],
+      "fact": "Yahoo started as a hand-curated web directory. By 1998 its homepage was one of the busiest link farms on the internet, a portal trying to be everyone's front door to the web.",
+      "beforeImg": "images/2026-12-18/yahoo-then.png",
+      "afterImg": "images/2026-12-18/yahoo-now.png"
+    },
+    {
+      "answer": "Netflix",
+      "year": 2007,
+      "accept": [
+        "netflix"
+      ],
+      "fact": "2007 was the year Netflix quietly added streaming as a bonus feature for DVD subscribers. Almost nobody noticed at the time that it would eventually replace the DVDs entirely.",
+      "beforeImg": "images/2026-12-18/netflix-then.png",
+      "afterImg": "images/2026-12-18/netflix-now.png"
+    },
+    {
+      "answer": "MTV",
+      "year": 2000,
+      "accept": [
+        "mtv"
+      ],
+      "fact": "MTV.com in its early years was less about video and more a promotional hub for the TV channel, since video streaming was still impractical for most home internet connections.",
+      "beforeImg": "images/2026-12-18/mtv-then.png",
+      "afterImg": "images/2026-12-18/mtv-now.png"
+    },
+    {
+      "answer": "Craigslist",
+      "year": 2004,
+      "accept": [
+        "craigslist"
+      ],
+      "fact": "Craigslist's design has barely changed since the 1990s, on purpose. The founder has said repeatedly that plain text links serve the function better than a redesign would.",
+      "beforeImg": "images/2026-12-18/craigslist-then.png",
+      "afterImg": "images/2026-12-18/craigslist-now.png"
+    },
+    {
+      "answer": "eHarmony",
+      "year": 2005,
+      "accept": [
+        "eharmony"
+      ],
+      "fact": "eHarmony launched in 2000 built entirely around a long compatibility questionnaire and matching algorithm, a more curated approach than the open-browsing model most dating sites used.",
+      "beforeImg": "images/2026-12-18/eharmony-then.png",
+      "afterImg": "images/2026-12-18/eharmony-now.png"
+    }
+  ]
+}
