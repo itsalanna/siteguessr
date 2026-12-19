@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-19",
+  "rounds": [
+    {
+      "answer": "MetaCrawler",
+      "year": 1999,
+      "accept": [
+        "metacrawler"
+      ],
+      "fact": "MetaCrawler was one of the first metasearch engines, launched in 1995 by University of Washington students combining results from several search engines into one list.",
+      "beforeImg": "images/2026-12-19/metacrawler-then.png",
+      "afterImg": "images/2026-12-19/metacrawler-now.png"
+    },
+    {
+      "answer": "The New York Times",
+      "year": 2000,
+      "accept": [
+        "new york times",
+        "nytimes",
+        "nyt"
+      ],
+      "fact": "The New York Times went online in 1996 and required free registration from the start, a controversial-at-the-time model that foreshadowed the paywalls most news sites use today.",
+      "beforeImg": "images/2026-12-19/nytimes-then.png",
+      "afterImg": "images/2026-12-19/nytimes-now.png"
+    },
+    {
+      "answer": "YouTube",
+      "year": 2008,
+      "accept": [
+        "youtube",
+        "you tube",
+        "yt"
+      ],
+      "fact": "Star ratings lasted until 2010. They were retired because almost everyone rated either 5 stars or 1, so the site switched to thumbs up/down.",
+      "beforeImg": "images/2026-12-19/youtube-then.png",
+      "afterImg": "images/2026-12-19/youtube-now.png"
+    },
+    {
+      "answer": "Rotten Tomatoes",
+      "year": 2002,
+      "accept": [
+        "rotten tomatoes"
+      ],
+      "fact": "Rotten Tomatoes launched in 1998 with its now-famous Tomatometer, distilling dozens of critic reviews into a single percentage score that became shorthand for a movie's quality.",
+      "beforeImg": "images/2026-12-19/rottentomatoes-then.png",
+      "afterImg": "images/2026-12-19/rottentomatoes-now.png"
+    },
+    {
+      "answer": "Engadget",
+      "year": 2007,
+      "accept": [
+        "engadget"
+      ],
+      "fact": "Engadget launched in 2004 and quickly became one of the most-read gadget blogs, known for live-blogging tech keynotes years before that became a standard practice across tech media.",
+      "beforeImg": "images/2026-12-19/engadget-then.png",
+      "afterImg": "images/2026-12-19/engadget-now.png"
+    }
+  ]
+}
