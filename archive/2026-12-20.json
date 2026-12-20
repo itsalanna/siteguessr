@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "rounds": [
+    {
+      "answer": "Neopets",
+      "year": 2003,
+      "accept": [
+        "neopets"
+      ],
+      "fact": "Neopets combined virtual pet care with a whole in-game economy, and its blending of ads directly into games and content drew scrutiny as advertising to kids became a bigger issue.",
+      "beforeImg": "images/2026-12-20/neopets-then.png",
+      "afterImg": "images/2026-12-20/neopets-now.png"
+    },
+    {
+      "answer": "Funny or Die",
+      "year": 2008,
+      "accept": [
+        "funny or die"
+      ],
+      "fact": "Funny or Die launched in 2007 co-founded by Will Ferrell, and its debut video 'The Landlord' became one of the most-watched comedy videos of the early web-video era.",
+      "beforeImg": "images/2026-12-20/funnyordie-then.png",
+      "afterImg": "images/2026-12-20/funnyordie-now.png"
+    },
+    {
+      "answer": "Netflix",
+      "year": 2007,
+      "accept": [
+        "netflix"
+      ],
+      "fact": "2007 was the year Netflix quietly added streaming as a bonus feature for DVD subscribers. Almost nobody noticed at the time that it would eventually replace the DVDs entirely.",
+      "beforeImg": "images/2026-12-20/netflix-then.png",
+      "afterImg": "images/2026-12-20/netflix-now.png"
+    },
+    {
+      "answer": "Travelocity",
+      "year": 2000,
+      "accept": [
+        "travelocity"
+      ],
+      "fact": "Travelocity launched in 1996 and was one of the first travel sites to let people book flights directly online, years before that became the default way to travel-plan.",
+      "beforeImg": "images/2026-12-20/travelocity-then.png",
+      "afterImg": "images/2026-12-20/travelocity-now.png"
+    },
+    {
+      "answer": "Craigslist",
+      "year": 2004,
+      "accept": [
+        "craigslist"
+      ],
+      "fact": "Craigslist's design has barely changed since the 1990s, on purpose. The founder has said repeatedly that plain text links serve the function better than a redesign would.",
+      "beforeImg": "images/2026-12-20/craigslist-then.png",
+      "afterImg": "images/2026-12-20/craigslist-now.png"
+    }
+  ]
+}
