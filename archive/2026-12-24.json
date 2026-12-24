@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-24",
+  "rounds": [
+    {
+      "answer": "Slack",
+      "year": 2015,
+      "accept": [
+        "slack"
+      ],
+      "fact": "Slack was built from the internal chat tool of Glitch, a whimsical MMO that shut down in 2012. The aubergine sidebar became so iconic that its 2019 rebrand made headlines.",
+      "beforeImg": "images/2026-12-24/slack-then.png",
+      "afterImg": "images/2026-12-24/slack-now.png"
+    },
+    {
+      "answer": "Microsoft",
+      "year": 1998,
+      "accept": [
+        "microsoft",
+        "msft"
+      ],
+      "fact": "Microsoft's homepage in the late 90s was essentially a portal to its own products, years before it settled into the cleaner corporate design language it uses today.",
+      "beforeImg": "images/2026-12-24/microsoft-then.png",
+      "afterImg": "images/2026-12-24/microsoft-now.png"
+    },
+    {
+      "answer": "Netflix",
+      "year": 2007,
+      "accept": [
+        "netflix"
+      ],
+      "fact": "2007 was the year Netflix quietly added streaming as a bonus feature for DVD subscribers. Almost nobody noticed at the time that it would eventually replace the DVDs entirely.",
+      "beforeImg": "images/2026-12-24/netflix-then.png",
+      "afterImg": "images/2026-12-24/netflix-now.png"
+    },
+    {
+      "answer": "Dell",
+      "year": 1999,
+      "accept": [
+        "dell"
+      ],
+      "fact": "Dell was one of the first major PC makers to let customers configure and order machines directly online, a build-to-order model that became central to its whole business.",
+      "beforeImg": "images/2026-12-24/dell-then.png",
+      "afterImg": "images/2026-12-24/dell-now.png"
+    },
+    {
+      "answer": "MP3.com",
+      "year": 2000,
+      "accept": [
+        "mp3.com"
+      ],
+      "fact": "MP3.com let independent artists upload and sell music directly to fans in the late 90s, an early version of the direct-to-fan model that platforms like Bandcamp use today.",
+      "beforeImg": "images/2026-12-24/mp3-then.png",
+      "afterImg": "images/2026-12-24/mp3-now.png"
+    }
+  ]
+}
