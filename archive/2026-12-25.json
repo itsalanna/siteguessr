@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-25",
+  "rounds": [
+    {
+      "answer": "Apple",
+      "year": 1999,
+      "accept": [
+        "apple",
+        "applecom"
+      ],
+      "fact": "This was the candy-colored iMac era. Apple's site leaned hard into translucent plastic and drop shadows, years before the brushed-aluminum minimalism it's known for today.",
+      "beforeImg": "images/2026-12-25/apple-then.png",
+      "afterImg": "images/2026-12-25/apple-now.png"
+    },
+    {
+      "answer": "Tom's Hardware",
+      "year": 2001,
+      "accept": [
+        "tom's hardware",
+        "toms hardware"
+      ],
+      "fact": "Tom's Hardware built its reputation on exhaustive PC component benchmarks, becoming one of the go-to sites for hardware enthusiasts well before mainstream tech blogs existed.",
+      "beforeImg": "images/2026-12-25/tomshardware-then.png",
+      "afterImg": "images/2026-12-25/tomshardware-now.png"
+    },
+    {
+      "answer": "Winamp",
+      "year": 2000,
+      "accept": [
+        "winamp"
+      ],
+      "fact": "Winamp's slogan 'It really whips the llama's ass' became one of the most recognizable taglines of the early MP3 era, and its skinnable interface inspired an entire community of custom designs.",
+      "beforeImg": "images/2026-12-25/winamp-then.png",
+      "afterImg": "images/2026-12-25/winamp-now.png"
+    },
+    {
+      "answer": "Target",
+      "year": 2001,
+      "accept": [
+        "target"
+      ],
+      "fact": "Target's early e-commerce site was famously slow to launch compared to competitors, relying on Amazon to actually run its online store's backend for several years.",
+      "beforeImg": "images/2026-12-25/target-then.png",
+      "afterImg": "images/2026-12-25/target-now.png"
+    },
+    {
+      "answer": "Salesforce",
+      "year": 2003,
+      "accept": [
+        "salesforce"
+      ],
+      "fact": "Salesforce launched in 1999 and helped popularize the whole idea of software delivered entirely over the web rather than installed on a company's own computers.",
+      "beforeImg": "images/2026-12-25/salesforce-then.png",
+      "afterImg": "images/2026-12-25/salesforce-now.png"
+    }
+  ]
+}
