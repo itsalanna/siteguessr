@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-26",
+  "rounds": [
+    {
+      "answer": "Apple",
+      "year": 1999,
+      "accept": [
+        "apple",
+        "applecom"
+      ],
+      "fact": "This was the candy-colored iMac era. Apple's site leaned hard into translucent plastic and drop shadows, years before the brushed-aluminum minimalism it's known for today.",
+      "beforeImg": "images/2026-12-26/apple-then.png",
+      "afterImg": "images/2026-12-26/apple-now.png"
+    },
+    {
+      "answer": "Hotmail",
+      "year": 1999,
+      "accept": [
+        "hotmail"
+      ],
+      "fact": "Hotmail was one of the first free webmail services, launched in 1996, and grew largely because every outgoing email carried a tagline advertising the service itself.",
+      "beforeImg": "images/2026-12-26/hotmail-then.png",
+      "afterImg": "images/2026-12-26/hotmail-now.png"
+    },
+    {
+      "answer": "Ticketmaster",
+      "year": 2000,
+      "accept": [
+        "ticketmaster"
+      ],
+      "fact": "Ticketmaster moved a huge chunk of its ticket sales online in the late 90s, a shift that eventually made its service fees a much more visible (and criticized) part of buying tickets.",
+      "beforeImg": "images/2026-12-26/ticketmaster-then.png",
+      "afterImg": "images/2026-12-26/ticketmaster-now.png"
+    },
+    {
+      "answer": "Delicious",
+      "year": 2006,
+      "accept": [
+        "delicious",
+        "del.icio.us"
+      ],
+      "fact": "Delicious (originally styled del.icio.us) popularized social bookmarking and the very concept of a 'tag,' letting users save and label links for themselves and everyone else to browse.",
+      "beforeImg": "images/2026-12-26/delicious-then.png",
+      "afterImg": "images/2026-12-26/delicious-now.png"
+    },
+    {
+      "answer": "iTunes",
+      "year": 2004,
+      "accept": [
+        "itunes"
+      ],
+      "fact": "The iTunes Store launched in 2003 selling songs for 99 cents each, a pricing model credited with convincing the music industry that people would actually pay for legal downloads.",
+      "beforeImg": "images/2026-12-26/itunes-then.png",
+      "afterImg": "images/2026-12-26/itunes-now.png"
+    }
+  ]
+}
