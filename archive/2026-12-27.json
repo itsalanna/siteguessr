@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-27",
+  "rounds": [
+    {
+      "answer": "Photobucket",
+      "year": 2007,
+      "accept": [
+        "photobucket"
+      ],
+      "fact": "Photobucket became the default way millions of MySpace users hosted images for their profiles, since MySpace itself didn't offer easy photo uploading in its early years.",
+      "beforeImg": "images/2026-12-27/photobucket-then.png",
+      "afterImg": "images/2026-12-27/photobucket-now.png"
+    },
+    {
+      "answer": "Newegg",
+      "year": 2005,
+      "accept": [
+        "newegg"
+      ],
+      "fact": "Newegg built a loyal following among PC builders by focusing almost entirely on computer parts, with a reputation for detailed listings and fast shipping that rivaled Amazon in that niche.",
+      "beforeImg": "images/2026-12-27/newegg-then.png",
+      "afterImg": "images/2026-12-27/newegg-now.png"
+    },
+    {
+      "answer": "Answers.com",
+      "year": 2006,
+      "accept": [
+        "answers.com",
+        "answers"
+      ],
+      "fact": "Answers.com built its early traffic by aggregating dictionary, encyclopedia, and reference content into a single searchable site, well before crowdsourced Q&A sites took over that space.",
+      "beforeImg": "images/2026-12-27/answers-then.png",
+      "afterImg": "images/2026-12-27/answers-now.png"
+    },
+    {
+      "answer": "Sports Illustrated",
+      "year": 2000,
+      "accept": [
+        "sports illustrated",
+        "si.com"
+      ],
+      "fact": "Sports Illustrated's website leaned on the magazine's decades of photography archives, at a time when high-quality sports photos were much harder to find elsewhere online.",
+      "beforeImg": "images/2026-12-27/si-then.png",
+      "afterImg": "images/2026-12-27/si-now.png"
+    },
+    {
+      "answer": "BuzzFeed",
+      "year": 2009,
+      "accept": [
+        "buzzfeed"
+      ],
+      "fact": "BuzzFeed started in 2006 as an experiment in tracking what content spreads virally online, well before its listicle format became one of the most imitated web formats of the 2010s.",
+      "beforeImg": "images/2026-12-27/buzzfeed-then.png",
+      "afterImg": "images/2026-12-27/buzzfeed-now.png"
+    }
+  ]
+}
