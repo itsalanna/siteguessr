@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28",
+  "rounds": [
+    {
+      "answer": "Netscape",
+      "year": 1999,
+      "accept": [
+        "netscape"
+      ],
+      "fact": "Netscape's browser dominated the early web so completely that Microsoft bundling Internet Explorer with Windows to compete became the center of a landmark antitrust case.",
+      "beforeImg": "images/2026-12-28/netscape-then.png",
+      "afterImg": "images/2026-12-28/netscape-now.png"
+    },
+    {
+      "answer": "Ask Jeeves",
+      "year": 2000,
+      "accept": [
+        "ask jeeves",
+        "ask.com",
+        "ask"
+      ],
+      "fact": "Ask Jeeves branded itself around a friendly butler mascot and the pitch of asking questions in plain English, a contrast to the keyword-heavy search engines of the era.",
+      "beforeImg": "images/2026-12-28/ask-then.png",
+      "afterImg": "images/2026-12-28/ask-now.png"
+    },
+    {
+      "answer": "Palm",
+      "year": 2000,
+      "accept": [
+        "palm",
+        "palmone"
+      ],
+      "fact": "Palm's PDAs were the dominant handheld computers of the late 90s, and its site sold both the devices and a marketplace of tiny downloadable apps years before smartphones existed.",
+      "beforeImg": "images/2026-12-28/palm-then.png",
+      "afterImg": "images/2026-12-28/palm-now.png"
+    },
+    {
+      "answer": "ABC News",
+      "year": 2000,
+      "accept": [
+        "abc news"
+      ],
+      "fact": "ABC News's early website tried to translate its broadcast anchors' star power onto the web, with a design that prioritized video clips even when most users were still on dial-up.",
+      "beforeImg": "images/2026-12-28/abcnews-then.png",
+      "afterImg": "images/2026-12-28/abcnews-now.png"
+    },
+    {
+      "answer": "Suck.com",
+      "year": 1998,
+      "accept": [
+        "suck.com",
+        "suck"
+      ],
+      "fact": "Suck.com pioneered a sarcastic, link-heavy, first-person writing style that influenced blog voice for years, despite the site itself shutting down back in 2001.",
+      "beforeImg": "images/2026-12-28/suck-then.png",
+      "afterImg": "images/2026-12-28/suck-now.png"
+    }
+  ]
+}
