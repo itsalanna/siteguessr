@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-29",
+  "rounds": [
+    {
+      "answer": "Priceline",
+      "year": 2000,
+      "accept": [
+        "priceline"
+      ],
+      "fact": "Priceline's original pitch was a 'name your own price' auction system for flights and hotels, an unusual model that made it one of the most talked-about dot-com startups of its era.",
+      "beforeImg": "images/2026-12-29/priceline-then.png",
+      "afterImg": "images/2026-12-29/priceline-now.png"
+    },
+    {
+      "answer": "CNET",
+      "year": 2000,
+      "accept": [
+        "cnet"
+      ],
+      "fact": "CNET launched in 1994 as one of the first tech-focused media companies built for the web, eventually growing to include Download.com and several other well-known tech properties.",
+      "beforeImg": "images/2026-12-29/cnet-then.png",
+      "afterImg": "images/2026-12-29/cnet-now.png"
+    },
+    {
+      "answer": "Kickstarter",
+      "year": 2010,
+      "accept": [
+        "kickstarter"
+      ],
+      "fact": "Kickstarter launched in 2009 and popularized the all-or-nothing crowdfunding model, where projects only get funded if they hit their goal, a rule meant to protect backers.",
+      "beforeImg": "images/2026-12-29/kickstarter-then.png",
+      "afterImg": "images/2026-12-29/kickstarter-now.png"
+    },
+    {
+      "answer": "USA Today",
+      "year": 2000,
+      "accept": [
+        "usa today",
+        "usatoday"
+      ],
+      "fact": "USA Today's website carried over the newspaper's signature colorful infographics and short-story format, designed for readers scanning quickly rather than reading in depth.",
+      "beforeImg": "images/2026-12-29/usatoday-then.png",
+      "afterImg": "images/2026-12-29/usatoday-now.png"
+    },
+    {
+      "answer": "LimeWire",
+      "year": 2005,
+      "accept": [
+        "limewire"
+      ],
+      "fact": "LimeWire became one of the most popular peer-to-peer file-sharing programs after Napster's shutdown, before being forced offline itself by a 2010 court injunction.",
+      "beforeImg": "images/2026-12-29/limewire-then.png",
+      "afterImg": "images/2026-12-29/limewire-now.png"
+    }
+  ]
+}
