@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "rounds": [
+    {
+      "answer": "Technorati",
+      "year": 2006,
+      "accept": [
+        "technorati"
+      ],
+      "fact": "Technorati was built specifically to search and rank blogs during the mid-2000s blogging boom, back when blogs were treated as a distinct category from the rest of the web.",
+      "beforeImg": "images/2026-12-30/technorati-then.png",
+      "afterImg": "images/2026-12-30/technorati-now.png"
+    },
+    {
+      "answer": "Juno",
+      "year": 1999,
+      "accept": [
+        "juno"
+      ],
+      "fact": "Juno offered free dial-up internet paid for entirely by advertising, and later merged with rival NetZero to survive the end of the free-ISP era.",
+      "beforeImg": "images/2026-12-30/juno-then.png",
+      "afterImg": "images/2026-12-30/juno-now.png"
+    },
+    {
+      "answer": "Microsoft",
+      "year": 1998,
+      "accept": [
+        "microsoft",
+        "msft"
+      ],
+      "fact": "Microsoft's homepage in the late 90s was essentially a portal to its own products, years before it settled into the cleaner corporate design language it uses today.",
+      "beforeImg": "images/2026-12-30/microsoft-then.png",
+      "afterImg": "images/2026-12-30/microsoft-now.png"
+    },
+    {
+      "answer": "Tom's Hardware",
+      "year": 2001,
+      "accept": [
+        "tom's hardware",
+        "toms hardware"
+      ],
+      "fact": "Tom's Hardware built its reputation on exhaustive PC component benchmarks, becoming one of the go-to sites for hardware enthusiasts well before mainstream tech blogs existed.",
+      "beforeImg": "images/2026-12-30/tomshardware-then.png",
+      "afterImg": "images/2026-12-30/tomshardware-now.png"
+    },
+    {
+      "answer": "Realtor.com",
+      "year": 2000,
+      "accept": [
+        "realtor.com",
+        "realtor"
+      ],
+      "fact": "Realtor.com launched in 1996 as the official listing site backed by the National Association of Realtors, giving it access to a huge database of listings its early competitors lacked.",
+      "beforeImg": "images/2026-12-30/realtor-then.png",
+      "afterImg": "images/2026-12-30/realtor-now.png"
+    }
+  ]
+}
