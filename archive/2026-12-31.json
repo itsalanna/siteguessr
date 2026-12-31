@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "rounds": [
+    {
+      "answer": "Allrecipes",
+      "year": 2003,
+      "accept": [
+        "allrecipes"
+      ],
+      "fact": "Allrecipes built its entire catalog from user-submitted recipes rather than professional chefs, an early example of crowdsourced content outperforming edited, expert-driven sites.",
+      "beforeImg": "images/2026-12-31/allrecipes-then.png",
+      "afterImg": "images/2026-12-31/allrecipes-now.png"
+    },
+    {
+      "answer": "Gawker",
+      "year": 2007,
+      "accept": [
+        "gawker"
+      ],
+      "fact": "Gawker built its identity on gossipy, irreverent media and tech coverage, and its comment sections were an early influential experiment in giving readers real visibility on a media site.",
+      "beforeImg": "images/2026-12-31/gawker-then.png",
+      "afterImg": "images/2026-12-31/gawker-now.png"
+    },
+    {
+      "answer": "Cracked.com",
+      "year": 2008,
+      "accept": [
+        "cracked",
+        "cracked.com"
+      ],
+      "fact": "Cracked was originally a print magazine positioned as Mad Magazine's competitor, before relaunching purely as a website built around list-style comedy articles in 2007.",
+      "beforeImg": "images/2026-12-31/cracked-then.png",
+      "afterImg": "images/2026-12-31/cracked-now.png"
+    },
+    {
+      "answer": "YouTube",
+      "year": 2008,
+      "accept": [
+        "youtube",
+        "you tube",
+        "yt"
+      ],
+      "fact": "Star ratings lasted until 2010. They were retired because almost everyone rated either 5 stars or 1, so the site switched to thumbs up/down.",
+      "beforeImg": "images/2026-12-31/youtube-then.png",
+      "afterImg": "images/2026-12-31/youtube-now.png"
+    },
+    {
+      "answer": "Wired",
+      "year": 2000,
+      "accept": [
+        "wired"
+      ],
+      "fact": "Wired magazine's website carried over its distinctive, colorful print design into the browser, standing out at a time when most news sites still looked like plain digital newspapers.",
+      "beforeImg": "images/2026-12-31/wired-then.png",
+      "afterImg": "images/2026-12-31/wired-now.png"
+    }
+  ]
+}
