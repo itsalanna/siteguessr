@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "rounds": [
+    {
+      "answer": "Suck.com",
+      "year": 1998,
+      "accept": [
+        "suck.com",
+        "suck"
+      ],
+      "fact": "Suck.com pioneered a sarcastic, link-heavy, first-person writing style that influenced blog voice for years, despite the site itself shutting down back in 2001.",
+      "beforeImg": "images/2027-01-01/suck-then.png",
+      "afterImg": "images/2027-01-01/suck-now.png"
+    },
+    {
+      "answer": "Slashdot",
+      "year": 2000,
+      "accept": [
+        "slashdot"
+      ],
+      "fact": "Slashdot popularized threaded, community-moderated comment sections years before that became standard, and getting linked from its front page could crash smaller sites entirely - a phenomenon known as 'the Slashdot effect.'",
+      "beforeImg": "images/2027-01-01/slashdot-then.png",
+      "afterImg": "images/2027-01-01/slashdot-now.png"
+    },
+    {
+      "answer": "CitySearch",
+      "year": 2000,
+      "accept": [
+        "citysearch"
+      ],
+      "fact": "CitySearch was one of the first sites to organize local business listings and reviews by city, years before Yelp or Google Maps made that kind of local search completely routine.",
+      "beforeImg": "images/2027-01-01/citysearch-then.png",
+      "afterImg": "images/2027-01-01/citysearch-now.png"
+    },
+    {
+      "answer": "Tumblr",
+      "year": 2010,
+      "accept": [
+        "tumblr"
+      ],
+      "fact": "Tumblr popularized the short-form 'microblogging' format, and grew so fast in its early years that it regularly had to fight off downtime from its own success.",
+      "beforeImg": "images/2027-01-01/tumblr-then.png",
+      "afterImg": "images/2027-01-01/tumblr-now.png"
+    },
+    {
+      "answer": "Gawker",
+      "year": 2007,
+      "accept": [
+        "gawker"
+      ],
+      "fact": "Gawker built its identity on gossipy, irreverent media and tech coverage, and its comment sections were an early influential experiment in giving readers real visibility on a media site.",
+      "beforeImg": "images/2027-01-01/gawker-then.png",
+      "afterImg": "images/2027-01-01/gawker-now.png"
+    }
+  ]
+}
