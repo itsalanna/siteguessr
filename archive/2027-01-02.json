@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-02",
+  "rounds": [
+    {
+      "answer": "IGN",
+      "year": 2001,
+      "accept": [
+        "ign"
+      ],
+      "fact": "IGN started in 1996 focused purely on Nintendo 64 coverage before expanding into the general gaming and entertainment site it is today.",
+      "beforeImg": "images/2027-01-02/ign-then.png",
+      "afterImg": "images/2027-01-02/ign-now.png"
+    },
+    {
+      "answer": "Reddit",
+      "year": 2006,
+      "accept": [
+        "reddit"
+      ],
+      "fact": "Reddit's original logo was a simple line drawing, and the site launched with fake accounts posting fake content just to make it look active on day one.",
+      "beforeImg": "images/2027-01-02/reddit-then.png",
+      "afterImg": "images/2027-01-02/reddit-now.png"
+    },
+    {
+      "answer": "Shutterfly",
+      "year": 2005,
+      "accept": [
+        "shutterfly"
+      ],
+      "fact": "Shutterfly built its business on printing physical photo books from digital pictures, a bridge business between film photography and today's all-digital photo storage.",
+      "beforeImg": "images/2027-01-02/shutterfly-then.png",
+      "afterImg": "images/2027-01-02/shutterfly-now.png"
+    },
+    {
+      "answer": "Webshots",
+      "year": 2004,
+      "accept": [
+        "webshots"
+      ],
+      "fact": "Webshots was one of the most popular photo-sharing communities of the early 2000s, and was also widely used as a source for desktop wallpaper downloads.",
+      "beforeImg": "images/2027-01-02/webshots-then.png",
+      "afterImg": "images/2027-01-02/webshots-now.png"
+    },
+    {
+      "answer": "StumbleUpon",
+      "year": 2008,
+      "accept": [
+        "stumbleupon"
+      ],
+      "fact": "StumbleUpon's whole concept was a browser button that took you to a random, algorithm-picked website matching your interests, a discovery model that faded as social feeds took over that role.",
+      "beforeImg": "images/2027-01-02/stumbleupon-then.png",
+      "afterImg": "images/2027-01-02/stumbleupon-now.png"
+    }
+  ]
+}
